@@ -1,0 +1,6 @@
+Flask
+requests-oauthlib
+google-auth
+google-auth-oauthlib
+google-api-python-client
+python-dotenv

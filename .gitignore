@@ -1,0 +1,22 @@
+# Python関連
+__pycache__/
+*.pyc
+.venv
+
+# 環境変数ファイル
+*.env
+
+# macOS固有
+.DS_Store
+
+# その他
+*.log
+*.sqlite3
+
+# IDE関連
+.vscode/
+.idea/
+
+# 生成AI関連
+.clinerules
+.serena
